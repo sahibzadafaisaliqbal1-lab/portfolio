@@ -259,62 +259,120 @@
             margin-bottom: 15px;
         }
 
-        /* Footer (now includes contact info) */
+        /* ===== FOOTER ===== */
 
-        footer {
+        .site-footer {
             background: #030704;
             border-top: 1px solid #176032;
-            padding: 50px 0 25px;
-            color: #aab6ad;
+            padding: 55px 0 0;
         }
 
-        .footer-heading {
+        .footer-brand {
             color: var(--green);
-            font-size: 28px;
+            font-size: 26px;
             font-weight: bold;
-            margin-bottom: 30px;
+            margin-bottom: 15px;
         }
 
-        .footer-contact-item {
-            text-align: center;
-            padding: 18px 10px;
-            background: #0a170e;
-            border: 1px solid #176032;
-            border-radius: 12px;
-            height: 100%;
+        .footer-about {
+            color: #aab6ad;
+            font-size: 15px;
+            line-height: 1.8;
+            max-width: 320px;
+        }
+
+        .footer-title {
+            color: var(--green);
+            font-size: 19px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-title::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 45px;
+            height: 2px;
+            background: var(--green);
+        }
+
+        .footer-contact-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-contact-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            color: #c7d3ca;
+            font-size: 15px;
+            margin-bottom: 16px;
+            line-height: 1.6;
+        }
+
+        .footer-contact-list li i {
+            color: var(--green);
+            font-size: 16px;
+            margin-top: 4px;
+            min-width: 18px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links li a {
+            color: #c7d3ca;
+            text-decoration: none;
+            font-size: 15px;
             transition: 0.3s;
         }
 
-        .footer-contact-item:hover {
-            border-color: var(--green);
-            box-shadow: 0 0 15px #00e67630;
-        }
-
-        .footer-contact-item i {
+        .footer-links li a:hover {
             color: var(--green);
-            font-size: 24px;
-            margin-bottom: 12px;
-            display: block;
+            padding-left: 5px;
         }
 
-        .footer-contact-item h5 {
-            color: white;
-            font-size: 17px;
-            margin-bottom: 8px;
+        .footer-social a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border: 1px solid #176032;
+            border-radius: 50%;
+            color: var(--green);
+            margin-right: 8px;
+            font-size: 16px;
+            text-decoration: none;
+            transition: 0.3s;
         }
 
-        .footer-contact-item p {
-            color: #c7d3ca;
-            margin: 0;
-            font-size: 15px;
+        .footer-social a:hover {
+            background: var(--green);
+            color: #001b09;
+            border-color: var(--green);
         }
 
         .footer-bottom {
-            margin-top: 40px;
-            padding-top: 20px;
+            margin-top: 45px;
             border-top: 1px solid #174b2b;
+            padding: 20px 0;
             text-align: center;
-            color: #aab6ad;
+            color: #8fa195;
+            font-size: 14px;
         }
 
         .footer-bottom span {
@@ -341,8 +399,12 @@
                 font-size: 28px;
             }
 
-            .footer-heading {
-                font-size: 24px;
+            .footer-about {
+                max-width: 100%;
+            }
+
+            .footer-title {
+                margin-top: 25px;
             }
         }
     </style>
@@ -372,7 +434,7 @@
                 <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
                 <li class="nav-item"><a class="nav-link" href="#wordpress">WordPress</a></li>
                 <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                <!-- Contact link removed from navbar -->
+                <!-- Contact link REMOVED from navbar -->
             </ul>
 
         </div>
@@ -389,7 +451,6 @@
 
             <div class="col-lg-5 text-center">
 
-                <!-- Apni picture yahan lagana -->
                 <img src="file_0000000089f8823081717a1f6d014fc4~2.jpg"
                 class="profile-img" alt="My Profile Picture">
 
@@ -718,62 +779,92 @@
 </section>
 
 
-<!-- FOOTER (includes all contact information, no separate contact section) -->
+<!-- ===== PROFESSIONAL FOOTER (CONTACT INFO INSIDE) ===== -->
 
-<footer id="contact">
+<footer class="site-footer">
 
     <div class="container">
 
-        <h2 class="footer-heading text-center">
-            &lt;/&gt; Get In Touch
-        </h2>
+        <div class="row">
 
-        <div class="row g-4 justify-content-center">
+            <!-- Column 1: Brand + About -->
+            <div class="col-lg-4 col-md-6 mb-4">
 
-            <!-- Name -->
-            <div class="col-md-6 col-lg-3">
-                <div class="footer-contact-item">
-                    <i class="fa-solid fa-user"></i>
-                    <h5>My Name</h5>
-                    <p>Sahib Zada Faisal Iqbal</p>
+                <h3 class="footer-brand">&lt;/&gt; Faisal Iqbal</h3>
+
+                <p class="footer-about">
+                    Professional Web Developer creating modern,
+                    responsive and user-friendly websites with
+                    HTML, CSS, Bootstrap, WordPress, Elementor,
+                    PHP and MySQL.
+                </p>
+
+                <div class="footer-social mt-3">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
                 </div>
+
             </div>
 
-            <!-- Gmail -->
-            <div class="col-md-6 col-lg-3">
-                <div class="footer-contact-item">
-                    <i class="fa-solid fa-envelope"></i>
-                    <h5>My Gmail</h5>
-                    <p>sahibzadafaisaliqbal1<br>@gmail.com</p>
-                </div>
+            <!-- Column 2: Contact Information -->
+            <div class="col-lg-4 col-md-6 mb-4">
+
+                <h4 class="footer-title">Contact Info</h4>
+
+                <ul class="footer-contact-list">
+
+                    <li>
+                        <i class="fa-solid fa-user"></i>
+                        <span>Sahib Zada Faisal Iqbal</span>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>sahibzadafaisaliqbal1@gmail.com</span>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+92 302 5400634</span>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Pakistan</span>
+                    </li>
+
+                </ul>
+
             </div>
 
-            <!-- Phone -->
-            <div class="col-md-6 col-lg-3">
-                <div class="footer-contact-item">
-                    <i class="fa-solid fa-phone"></i>
-                    <h5>Phone Number</h5>
-                    <p>+92 302 5400634</p>
-                </div>
-            </div>
+            <!-- Column 3: Quick Links -->
+            <div class="col-lg-4 col-md-6 mb-4">
 
-            <!-- Location -->
-            <div class="col-md-6 col-lg-3">
-                <div class="footer-contact-item">
-                    <i class="fa-solid fa-location-dot"></i>
-                    <h5>Location</h5>
-                    <p>Pakistan</p>
-                </div>
+                <h4 class="footer-title">Quick Links</h4>
+
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#skills">My Skills</a></li>
+                    <li><a href="#wordpress">WordPress</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+
             </div>
 
         </div>
 
-        <!-- Bottom copyright -->
-        <div class="footer-bottom">
-            <h5><span>&lt;/&gt;</span> Web Developer</h5>
-            <p>© 2026 Sahib Zada Faisal Iqbal. All Rights Reserved.</p>
-        </div>
+    </div>
 
+    <!-- Bottom copyright bar -->
+    <div class="footer-bottom">
+        <div class="container">
+            <p class="mb-0">
+                &copy; 2026 <span>Sahib Zada Faisal Iqbal</span>. All Rights Reserved.
+            </p>
+        </div>
     </div>
 
 </footer>
