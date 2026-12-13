@@ -259,60 +259,65 @@
             margin-bottom: 15px;
         }
 
-        /* Contact */
-
-        .contact-section {
-            background: #09160e;
-        }
-
-        .contact-info {
-            background: #050a07;
-            padding: 30px;
-            border-radius: 15px;
-            border: 1px solid #176032;
-            height: 100%;
-        }
-
-        .contact-info p {
-            margin: 22px 0;
-            color: #c7d3ca;
-        }
-
-        .contact-info i {
-            color: var(--green);
-            font-size: 21px;
-            margin-right: 12px;
-        }
-
-        .form-control {
-            background: #0d1911;
-            border: 1px solid #315c3c;
-            color: white;
-            padding: 13px;
-        }
-
-        .form-control:focus {
-            background: #0d1911;
-            color: white;
-            border-color: var(--green);
-            box-shadow: 0 0 10px #00e67640;
-        }
-
-        .form-control::placeholder {
-            color: #aab6ad;
-        }
-
-        /* Footer */
+        /* Footer (now includes contact info) */
 
         footer {
             background: #030704;
             border-top: 1px solid #176032;
-            padding: 25px 0;
+            padding: 50px 0 25px;
+            color: #aab6ad;
+        }
+
+        .footer-heading {
+            color: var(--green);
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .footer-contact-item {
+            text-align: center;
+            padding: 18px 10px;
+            background: #0a170e;
+            border: 1px solid #176032;
+            border-radius: 12px;
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .footer-contact-item:hover {
+            border-color: var(--green);
+            box-shadow: 0 0 15px #00e67630;
+        }
+
+        .footer-contact-item i {
+            color: var(--green);
+            font-size: 24px;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .footer-contact-item h5 {
+            color: white;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        .footer-contact-item p {
+            color: #c7d3ca;
+            margin: 0;
+            font-size: 15px;
+        }
+
+        .footer-bottom {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #174b2b;
             text-align: center;
             color: #aab6ad;
         }
 
-        footer span {
+        .footer-bottom span {
             color: var(--green);
         }
 
@@ -334,6 +339,10 @@
 
             .section-title {
                 font-size: 28px;
+            }
+
+            .footer-heading {
+                font-size: 24px;
             }
         }
     </style>
@@ -363,7 +372,7 @@
                 <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
                 <li class="nav-item"><a class="nav-link" href="#wordpress">WordPress</a></li>
                 <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                <!-- Contact link removed from navbar -->
             </ul>
 
         </div>
@@ -709,68 +718,61 @@
 </section>
 
 
+<!-- FOOTER (includes all contact information, no separate contact section) -->
 
-<!-- CONTACT SECTION -->
-
-<section class="section-padding contact-section" id="contact">
+<footer id="contact">
 
     <div class="container">
 
-        <h2 class="section-title">Contact <span>Me</span></h2>
+        <h2 class="footer-heading text-center">
+            &lt;/&gt; Get In Touch
+        </h2>
 
-        <div class="row g-4">
+        <div class="row g-4 justify-content-center">
 
+            <!-- Name -->
             <div class="col-md-6 col-lg-3">
-                <div class="contact-info text-center">
+                <div class="footer-contact-item">
                     <i class="fa-solid fa-user"></i>
-                    <h4>My Name</h4>
+                    <h5>My Name</h5>
                     <p>Sahib Zada Faisal Iqbal</p>
                 </div>
             </div>
 
+            <!-- Gmail -->
             <div class="col-md-6 col-lg-3">
-                <div class="contact-info text-center">
+                <div class="footer-contact-item">
                     <i class="fa-solid fa-envelope"></i>
-                    <h4>My Gmail</h4>
+                    <h5>My Gmail</h5>
                     <p>sahibzadafaisaliqbal1<br>@gmail.com</p>
                 </div>
             </div>
 
+            <!-- Phone -->
             <div class="col-md-6 col-lg-3">
-                <div class="contact-info text-center">
+                <div class="footer-contact-item">
                     <i class="fa-solid fa-phone"></i>
-                    <h4>Phone Number</h4>
+                    <h5>Phone Number</h5>
                     <p>+92 302 5400634</p>
                 </div>
             </div>
 
+            <!-- Location -->
             <div class="col-md-6 col-lg-3">
-                <div class="contact-info text-center">
+                <div class="footer-contact-item">
                     <i class="fa-solid fa-location-dot"></i>
-                    <h4>Location</h4>
+                    <h5>Location</h5>
                     <p>Pakistan</p>
                 </div>
             </div>
 
         </div>
 
-    </div>
-
-</section>
-
-
-
-<!-- FOOTER -->
-
-<footer>
-
-    <div class="container">
-
-        <h4><span> &lt;/&gt; </span> Web Developer</h4>
-
-        <p>
-            © 2026 Your Name. All Rights Reserved.
-        </p>
+        <!-- Bottom copyright -->
+        <div class="footer-bottom">
+            <h5><span>&lt;/&gt;</span> Web Developer</h5>
+            <p>© 2026 Sahib Zada Faisal Iqbal. All Rights Reserved.</p>
+        </div>
 
     </div>
 
